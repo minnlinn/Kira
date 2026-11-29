@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+}
+
+@layer base {
+  html {
+    font-size: 18px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F7F3EA;
+    color: #2B2520;
+    line-height: 1.5;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 3px solid #3B6B4C;
+    outline-offset: 2px;
+  }
+}
+
+.diary-card {
+  background: rgba(255, 253, 249, 0.93);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 2px solid #D6CEC2;
+  box-shadow: 0 10px 26px rgba(62, 50, 38, 0.07);
+  border-radius: 22px;
+}
+
+.stamp-disahkan {
+  background-color: #E5F2E8;
+  color: #245536;
+  border: 2px solid #245536;
+  box-shadow: inset 0 0 0 2px #E5F2E8, inset 0 0 0 3px rgba(36, 85, 54, 0.35);
+}
+
+.stamp-belum {
+  background-color: #FDF0E6;
+  color: #9A3424;
+  border: 2px solid #9A3424;
+  box-shadow: inset 0 0 0 2px #FDF0E6, inset 0 0 0 3px rgba(154, 52, 36, 0.35);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

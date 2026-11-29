@@ -1,0 +1,8 @@
+{
+  "name": "Kira — Penang Hawker e-Invois & Tax Shield",
+  "description": "AI-powered e-invoicing, dialect chit decrypter, and LHDN MyInvois tax shield built for elderly Penang hawkers and market stall owners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
